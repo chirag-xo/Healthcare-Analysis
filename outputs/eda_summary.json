@@ -1,0 +1,11 @@
+{
+  "total_encounters": 99343,
+  "unique_patients": 69990,
+  "readmitted_30d_count": 11314,
+  "readmitted_30d_rate_pct": 11.39,
+  "mean_los_days": 4.38,
+  "median_los_days": 4.0,
+  "mean_num_medications": 15.98,
+  "mean_num_diagnoses": 7.4,
+  "mean_prior_utilization": 1.2
+}

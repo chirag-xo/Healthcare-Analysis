@@ -1,0 +1,5 @@
+insulin_status,encounter_count,share_of_encounters_pct,readmissions_30d,readmission_rate_30d_pct
+Down,11908,11.99,1693,14.22
+Up,10987,11.06,1465,13.33
+Steady,30069,30.27,3420,11.37
+No,46379,46.69,4736,10.21

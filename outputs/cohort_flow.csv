@@ -1,0 +1,3 @@
+step,encounters,unique_patients,excluded_encounters,rationale
+1. Raw UCI Dataset,101766,71518,0,All hospital encounters (1999-2008) across 130 US hospitals
+2. Exclude Expired / Hospice Discharges,99343,69990,2423,"Excluded discharge_disposition_id in {11, 13, 14, 19, 20, 21} because 30-day readmission is not observable/meaningful"

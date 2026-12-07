@@ -1,0 +1,4 @@
+prior_inpatient_visits,encounter_count,unique_patients,readmissions_30d,readmission_rate_30d_pct,avg_los_days
+0,66245,62466,5690,8.59,4.19
+1,18984,17395,2516,13.25,4.65
+2+,14114,7901,3108,22.02,4.88

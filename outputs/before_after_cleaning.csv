@@ -1,0 +1,7 @@
+metric,raw,cleaned
+Total Encounters,101766.0,99343.0
+Unique Patients,71518.0,69990.0
+Columns,50.0,75.0
+Duplicate Encounter IDs,0.0,0.0
+30-Day Readmission Rate (%),11.16,11.39
+Mean Length of Stay (days),4.4,4.38

@@ -1,0 +1,12 @@
+subgroup_dimension,subgroup_value,test_encounters,readmission_rate_pct,lr_roc_auc,rf_roc_auc
+age_cohort,30-49,2638,10.58,0.664,0.673
+age_cohort,50-69,7735,10.6,0.6723,0.6738
+age_cohort,70+,8874,11.8,0.6206,0.6386
+age_cohort,<30,555,12.61,0.8349,0.8272
+gender,Female,10645,11.16,0.6605,0.6709
+gender,Male,9157,11.23,0.6511,0.6592
+race,AfricanAmerican,3707,10.68,0.6436,0.6461
+race,Caucasian,14886,11.47,0.6543,0.6646
+race,Hispanic,371,10.51,0.7725,0.781
+race,Missing,418,9.09,0.6668,0.672
+race,Other,298,8.72,0.7042,0.7076

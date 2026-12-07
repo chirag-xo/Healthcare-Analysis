@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,precision,recall,specificity,f1_score,accuracy,brier_score,tn,fp,fn,tp
+Dummy Classifier (Baseline),0.5,0.1119,0.0,0.0,1.0,0.0,0.8881,0.1119,17586,0,2216,0
+Logistic Regression (Balanced),0.656,0.2034,0.174,0.5469,0.6729,0.2641,0.6588,0.229,11834,5752,1004,1212
+Random Forest (Balanced),0.6651,0.2121,0.176,0.6051,0.643,0.2727,0.6387,0.2195,11307,6279,875,1341

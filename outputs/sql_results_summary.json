@@ -1,0 +1,530 @@
+{
+  "sql_cohort_analysis_q1.csv": [
+    {
+      "total_encounters": 99343,
+      "unique_patients": 69990,
+      "readmissions_30d": 11314,
+      "encounter_readmission_rate_pct": 11.39,
+      "patients_ever_readmitted_30d": 8805,
+      "patient_readmission_rate_pct": 12.58,
+      "avg_los_days": 4.38,
+      "avg_prior_utilization": 1.2
+    }
+  ],
+  "sql_cohort_analysis_q2.csv": [
+    {
+      "age_group": "[0-10)",
+      "encounter_count": 160,
+      "unique_patients": 153,
+      "readmissions_30d": 3,
+      "readmission_rate_30d_pct": 1.88,
+      "avg_los_days": 2.52
+    },
+    {
+      "age_group": "[10-20)",
+      "encounter_count": 690,
+      "unique_patients": 535,
+      "readmissions_30d": 40,
+      "readmission_rate_30d_pct": 5.8,
+      "avg_los_days": 3.19
+    },
+    {
+      "age_group": "[20-30)",
+      "encounter_count": 1649,
+      "unique_patients": 1132,
+      "readmissions_30d": 236,
+      "readmission_rate_30d_pct": 14.31,
+      "avg_los_days": 3.57
+    },
+    {
+      "age_group": "[30-40)",
+      "encounter_count": 3764,
+      "unique_patients": 2720,
+      "readmissions_30d": 424,
+      "readmission_rate_30d_pct": 11.26,
+      "avg_los_days": 3.8
+    },
+    {
+      "age_group": "[40-50)",
+      "encounter_count": 9607,
+      "unique_patients": 6906,
+      "readmissions_30d": 1024,
+      "readmission_rate_30d_pct": 10.66,
+      "avg_los_days": 4.03
+    },
+    {
+      "age_group": "[50-60)",
+      "encounter_count": 17060,
+      "unique_patients": 12548,
+      "readmissions_30d": 1667,
+      "readmission_rate_30d_pct": 9.77,
+      "avg_los_days": 4.12
+    },
+    {
+      "age_group": "[60-70)",
+      "encounter_count": 22059,
+      "unique_patients": 16006,
+      "readmissions_30d": 2493,
+      "readmission_rate_30d_pct": 11.3,
+      "avg_los_days": 4.37
+    },
+    {
+      "age_group": "[70-80)",
+      "encounter_count": 25331,
+      "unique_patients": 18114,
+      "readmissions_30d": 3054,
+      "readmission_rate_30d_pct": 12.06,
+      "avg_los_days": 4.57
+    },
+    {
+      "age_group": "[80-90)",
+      "encounter_count": 16434,
+      "unique_patients": 11514,
+      "readmissions_30d": 2065,
+      "readmission_rate_30d_pct": 12.57,
+      "avg_los_days": 4.79
+    },
+    {
+      "age_group": "[90-100)",
+      "encounter_count": 2589,
+      "unique_patients": 1897,
+      "readmissions_30d": 308,
+      "readmission_rate_30d_pct": 11.9,
+      "avg_los_days": 4.78
+    }
+  ],
+  "sql_cohort_analysis_q3.csv": [
+    {
+      "gender": "Female",
+      "encounter_count": 53455,
+      "unique_patients": 37239,
+      "readmissions_30d": 6128,
+      "readmission_rate_30d_pct": 11.46
+    },
+    {
+      "gender": "Male",
+      "encounter_count": 45885,
+      "unique_patients": 32748,
+      "readmissions_30d": 5186,
+      "readmission_rate_30d_pct": 11.3
+    }
+  ],
+  "sql_readmission_analysis_q1.csv": [
+    {
+      "los_category": "1-2 days",
+      "encounter_count": 30715,
+      "readmissions_30d": 2864,
+      "readmission_rate_30d_pct": 9.32,
+      "avg_medications": 11.86,
+      "avg_diagnoses": 6.83
+    },
+    {
+      "los_category": "3-5 days",
+      "encounter_count": 40865,
+      "readmissions_30d": 4720,
+      "readmission_rate_30d_pct": 11.55,
+      "avg_medications": 15.62,
+      "avg_diagnoses": 7.45
+    },
+    {
+      "los_category": "6-9 days",
+      "encounter_count": 20201,
+      "readmissions_30d": 2727,
+      "readmission_rate_30d_pct": 13.5,
+      "avg_medications": 19.99,
+      "avg_diagnoses": 7.9
+    },
+    {
+      "los_category": "10+ days",
+      "encounter_count": 7562,
+      "readmissions_30d": 1003,
+      "readmission_rate_30d_pct": 13.26,
+      "avg_medications": 23.91,
+      "avg_diagnoses": 8.14
+    }
+  ],
+  "sql_readmission_analysis_q2.csv": [
+    {
+      "insulin_status": "Down",
+      "encounter_count": 11908,
+      "share_of_encounters_pct": 11.99,
+      "readmissions_30d": 1693,
+      "readmission_rate_30d_pct": 14.22
+    },
+    {
+      "insulin_status": "Up",
+      "encounter_count": 10987,
+      "share_of_encounters_pct": 11.06,
+      "readmissions_30d": 1465,
+      "readmission_rate_30d_pct": 13.33
+    },
+    {
+      "insulin_status": "Steady",
+      "encounter_count": 30069,
+      "share_of_encounters_pct": 30.27,
+      "readmissions_30d": 3420,
+      "readmission_rate_30d_pct": 11.37
+    },
+    {
+      "insulin_status": "No",
+      "encounter_count": 46379,
+      "share_of_encounters_pct": 46.69,
+      "readmissions_30d": 4736,
+      "readmission_rate_30d_pct": 10.21
+    }
+  ],
+  "sql_readmission_analysis_q3.csv": [
+    {
+      "medication_changed": "Yes",
+      "encounter_count": 46122,
+      "readmissions_30d": 5545,
+      "readmission_rate_30d_pct": 12.02,
+      "avg_active_diabetes_meds": 1.89
+    },
+    {
+      "medication_changed": "No",
+      "encounter_count": 53221,
+      "readmissions_30d": 5769,
+      "readmission_rate_30d_pct": 10.84,
+      "avg_active_diabetes_meds": 0.57
+    }
+  ],
+  "sql_healthcare_utilization_q1.csv": [
+    {
+      "prior_inpatient_visits": "0",
+      "encounter_count": 66245,
+      "unique_patients": 62466,
+      "readmissions_30d": 5690,
+      "readmission_rate_30d_pct": 8.59,
+      "avg_los_days": 4.19
+    },
+    {
+      "prior_inpatient_visits": "1",
+      "encounter_count": 18984,
+      "unique_patients": 17395,
+      "readmissions_30d": 2516,
+      "readmission_rate_30d_pct": 13.25,
+      "avg_los_days": 4.65
+    },
+    {
+      "prior_inpatient_visits": "2+",
+      "encounter_count": 14114,
+      "unique_patients": 7901,
+      "readmissions_30d": 3108,
+      "readmission_rate_30d_pct": 22.02,
+      "avg_los_days": 4.88
+    }
+  ],
+  "sql_healthcare_utilization_q2.csv": [
+    {
+      "prior_emergency_visits": "0",
+      "encounter_count": 88249,
+      "unique_patients": 65437,
+      "readmissions_30d": 9431,
+      "readmission_rate_30d_pct": 10.69
+    },
+    {
+      "prior_emergency_visits": "1",
+      "encounter_count": 7474,
+      "unique_patients": 5503,
+      "readmissions_30d": 1097,
+      "readmission_rate_30d_pct": 14.68
+    },
+    {
+      "prior_emergency_visits": "2+",
+      "encounter_count": 3620,
+      "unique_patients": 2042,
+      "readmissions_30d": 786,
+      "readmission_rate_30d_pct": 21.71
+    }
+  ],
+  "sql_healthcare_utilization_q3.csv": [
+    {
+      "age_cohort": "30-49",
+      "prior_inpatient_cat": "0",
+      "encounter_count": 9033,
+      "avg_inpatient": 0.0,
+      "avg_emergency": 0.15,
+      "avg_outpatient": 0.23,
+      "avg_los_days": 3.73,
+      "readmission_rate_30d_pct": 6.87
+    },
+    {
+      "age_cohort": "30-49",
+      "prior_inpatient_cat": "1",
+      "encounter_count": 2170,
+      "avg_inpatient": 1.0,
+      "avg_emergency": 0.41,
+      "avg_outpatient": 0.36,
+      "avg_los_days": 4.23,
+      "readmission_rate_30d_pct": 12.81
+    },
+    {
+      "age_cohort": "30-49",
+      "prior_inpatient_cat": "2+",
+      "encounter_count": 2168,
+      "avg_inpatient": 3.52,
+      "avg_emergency": 1.41,
+      "avg_outpatient": 0.67,
+      "avg_los_days": 4.68,
+      "readmission_rate_30d_pct": 25.32
+    },
+    {
+      "age_cohort": "50-69",
+      "prior_inpatient_cat": "0",
+      "encounter_count": 26518,
+      "avg_inpatient": 0.0,
+      "avg_emergency": 0.09,
+      "avg_outpatient": 0.26,
+      "avg_los_days": 4.06,
+      "readmission_rate_30d_pct": 7.81
+    },
+    {
+      "age_cohort": "50-69",
+      "prior_inpatient_cat": "1",
+      "encounter_count": 7241,
+      "avg_inpatient": 1.0,
+      "avg_emergency": 0.24,
+      "avg_outpatient": 0.47,
+      "avg_los_days": 4.53,
+      "readmission_rate_30d_pct": 12.82
+    },
+    {
+      "age_cohort": "50-69",
+      "prior_inpatient_cat": "2+",
+      "encounter_count": 5360,
+      "avg_inpatient": 3.06,
+      "avg_emergency": 0.62,
+      "avg_outpatient": 0.75,
+      "avg_los_days": 4.89,
+      "readmission_rate_30d_pct": 21.66
+    },
+    {
+      "age_cohort": "70+",
+      "prior_inpatient_cat": "0",
+      "encounter_count": 28986,
+      "avg_inpatient": 0.0,
+      "avg_emergency": 0.08,
+      "avg_outpatient": 0.31,
+      "avg_los_days": 4.52,
+      "readmission_rate_30d_pct": 10.07
+    },
+    {
+      "age_cohort": "70+",
+      "prior_inpatient_cat": "1",
+      "encounter_count": 9224,
+      "avg_inpatient": 1.0,
+      "avg_emergency": 0.18,
+      "avg_outpatient": 0.5,
+      "avg_los_days": 4.89,
+      "readmission_rate_30d_pct": 13.66
+    },
+    {
+      "age_cohort": "70+",
+      "prior_inpatient_cat": "2+",
+      "encounter_count": 6144,
+      "avg_inpatient": 2.83,
+      "avg_emergency": 0.33,
+      "avg_outpatient": 0.65,
+      "avg_los_days": 5.0,
+      "readmission_rate_30d_pct": 20.31
+    },
+    {
+      "age_cohort": "<30",
+      "prior_inpatient_cat": "0",
+      "encounter_count": 1708,
+      "avg_inpatient": 0.0,
+      "avg_emergency": 0.13,
+      "avg_outpatient": 0.21,
+      "avg_los_days": 3.19,
+      "readmission_rate_30d_pct": 4.63
+    },
+    {
+      "age_cohort": "<30",
+      "prior_inpatient_cat": "1",
+      "encounter_count": 349,
+      "avg_inpatient": 1.0,
+      "avg_emergency": 0.49,
+      "avg_outpatient": 0.35,
+      "avg_los_days": 3.55,
+      "readmission_rate_30d_pct": 14.33
+    },
+    {
+      "age_cohort": "<30",
+      "prior_inpatient_cat": "2+",
+      "encounter_count": 442,
+      "avg_inpatient": 5.06,
+      "avg_emergency": 1.52,
+      "avg_outpatient": 0.55,
+      "avg_los_days": 4.06,
+      "readmission_rate_30d_pct": 33.94
+    }
+  ],
+  "sql_patient_segmentation_q1.csv": [
+    {
+      "risk_rank": 1,
+      "age_cohort": "30-49",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Home",
+      "insulin_status": "Up",
+      "encounter_count": 267,
+      "unique_patients": 165,
+      "readmissions_30d": 78,
+      "readmission_rate_30d_pct": 29.21
+    },
+    {
+      "risk_rank": 2,
+      "age_cohort": "50-69",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Home Health/IV",
+      "insulin_status": "Steady",
+      "encounter_count": 233,
+      "unique_patients": 196,
+      "readmissions_30d": 65,
+      "readmission_rate_30d_pct": 27.9
+    },
+    {
+      "risk_rank": 3,
+      "age_cohort": "50-69",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Post-Acute/SNF/Rehab",
+      "insulin_status": "Steady",
+      "encounter_count": 261,
+      "unique_patients": 222,
+      "readmissions_30d": 72,
+      "readmission_rate_30d_pct": 27.59
+    },
+    {
+      "risk_rank": 4,
+      "age_cohort": "30-49",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Home",
+      "insulin_status": "Down",
+      "encounter_count": 320,
+      "unique_patients": 227,
+      "readmissions_30d": 86,
+      "readmission_rate_30d_pct": 26.88
+    },
+    {
+      "risk_rank": 5,
+      "age_cohort": "30-49",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Home",
+      "insulin_status": "Steady",
+      "encounter_count": 486,
+      "unique_patients": 354,
+      "readmissions_30d": 125,
+      "readmission_rate_30d_pct": 25.72
+    },
+    {
+      "risk_rank": 6,
+      "age_cohort": "50-69",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Post-Acute/SNF/Rehab",
+      "insulin_status": "No",
+      "encounter_count": 260,
+      "unique_patients": 215,
+      "readmissions_30d": 66,
+      "readmission_rate_30d_pct": 25.38
+    },
+    {
+      "risk_rank": 7,
+      "age_cohort": "70+",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Home",
+      "insulin_status": "Down",
+      "encounter_count": 296,
+      "unique_patients": 243,
+      "readmissions_30d": 73,
+      "readmission_rate_30d_pct": 24.66
+    },
+    {
+      "risk_rank": 8,
+      "age_cohort": "70+",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Post-Acute/SNF/Rehab",
+      "insulin_status": "Down",
+      "encounter_count": 373,
+      "unique_patients": 313,
+      "readmissions_30d": 85,
+      "readmission_rate_30d_pct": 22.79
+    },
+    {
+      "risk_rank": 9,
+      "age_cohort": "70+",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Post-Acute/SNF/Rehab",
+      "insulin_status": "No",
+      "encounter_count": 730,
+      "unique_patients": 613,
+      "readmissions_30d": 161,
+      "readmission_rate_30d_pct": 22.05
+    },
+    {
+      "risk_rank": 10,
+      "age_cohort": "50-69",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Home",
+      "insulin_status": "No",
+      "encounter_count": 1150,
+      "unique_patients": 829,
+      "readmissions_30d": 240,
+      "readmission_rate_30d_pct": 20.87
+    },
+    {
+      "risk_rank": 11,
+      "age_cohort": "30-49",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Home",
+      "insulin_status": "No",
+      "encounter_count": 489,
+      "unique_patients": 323,
+      "readmissions_30d": 101,
+      "readmission_rate_30d_pct": 20.65
+    },
+    {
+      "risk_rank": 12,
+      "age_cohort": "50-69",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Home Health/IV",
+      "insulin_status": "No",
+      "encounter_count": 373,
+      "unique_patients": 287,
+      "readmissions_30d": 77,
+      "readmission_rate_30d_pct": 20.64
+    },
+    {
+      "risk_rank": 13,
+      "age_cohort": "70+",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Other/Unknown",
+      "insulin_status": "No",
+      "encounter_count": 200,
+      "unique_patients": 143,
+      "readmissions_30d": 41,
+      "readmission_rate_30d_pct": 20.5
+    },
+    {
+      "risk_rank": 14,
+      "age_cohort": "70+",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Post-Acute/SNF/Rehab",
+      "insulin_status": "Up",
+      "encounter_count": 374,
+      "unique_patients": 307,
+      "readmissions_30d": 76,
+      "readmission_rate_30d_pct": 20.32
+    },
+    {
+      "risk_rank": 15,
+      "age_cohort": "70+",
+      "prior_inpatient_cat": "2+",
+      "discharge_disposition_group": "Home Health/IV",
+      "insulin_status": "No",
+      "encounter_count": 588,
+      "unique_patients": 478,
+      "readmissions_30d": 119,
+      "readmission_rate_30d_pct": 20.24
+    }
+  ]
+}

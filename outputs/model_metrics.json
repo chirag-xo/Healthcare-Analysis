@@ -1,0 +1,57 @@
+{
+  "split_strategy": "GroupShuffleSplit(test_size=0.20, random_state=42) by patient_nbr",
+  "train_encounters": 79541,
+  "test_encounters": 19802,
+  "train_patients": 55992,
+  "test_patients": 13998,
+  "patient_overlap": 0,
+  "train_positive_rate_pct": 11.44,
+  "test_positive_rate_pct": 11.19,
+  "models": [
+    {
+      "model": "Dummy Classifier (Baseline)",
+      "roc_auc": 0.5,
+      "pr_auc": 0.1119,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1_score": 0.0,
+      "accuracy": 0.8881,
+      "brier_score": 0.1119,
+      "tn": 17586,
+      "fp": 0,
+      "fn": 2216,
+      "tp": 0
+    },
+    {
+      "model": "Logistic Regression (Balanced)",
+      "roc_auc": 0.656,
+      "pr_auc": 0.2034,
+      "precision": 0.174,
+      "recall": 0.5469,
+      "specificity": 0.6729,
+      "f1_score": 0.2641,
+      "accuracy": 0.6588,
+      "brier_score": 0.229,
+      "tn": 11834,
+      "fp": 5752,
+      "fn": 1004,
+      "tp": 1212
+    },
+    {
+      "model": "Random Forest (Balanced)",
+      "roc_auc": 0.6651,
+      "pr_auc": 0.2121,
+      "precision": 0.176,
+      "recall": 0.6051,
+      "specificity": 0.643,
+      "f1_score": 0.2727,
+      "accuracy": 0.6387,
+      "brier_score": 0.2195,
+      "tn": 11307,
+      "fp": 6279,
+      "fn": 875,
+      "tp": 1341
+    }
+  ]
+}

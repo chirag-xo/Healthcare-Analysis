@@ -1,0 +1,66 @@
+feature,lr_std_coef,lr_abs_coef,rf_importance
+number_inpatient,0.3618,0.3618,0.2643
+discharge_disposition_group_Home,-0.3472,0.3472,0.0743
+num_lab_procedures,0.04,0.04,0.0614
+num_medications,0.0411,0.0411,0.0606
+discharge_disposition_group_Post-Acute/SNF/Rehab,0.2226,0.2226,0.0529
+los_days,0.0197,0.0197,0.0501
+number_diagnoses,0.0802,0.0802,0.0493
+number_emergency,0.0718,0.0718,0.0469
+num_procedures,-0.0469,0.0469,0.027
+active_diabetes_med_count,-0.071,0.071,0.0188
+number_outpatient,-0.0089,0.0089,0.0167
+age_cohort_70+,0.079,0.079,0.0147
+primary_diag_cat_Circulatory,0.0803,0.0803,0.0124
+insulin_status_No,-0.0738,0.0738,0.0114
+age_cohort_50-69,-0.01,0.01,0.0107
+admission_source_group_Emergency Room,0.033,0.033,0.0097
+gender_Female,-0.0213,0.0213,0.0096
+discharge_disposition_group_Home Health/IV,-0.148,0.148,0.0096
+primary_diag_cat_Respiratory,-0.1867,0.1867,0.0094
+gender_Male,0.0105,0.0105,0.0094
+insulin_status_Down,0.092,0.092,0.009
+admission_type_group_Emergency,0.0473,0.0473,0.0089
+hba1c_status_None,0.1074,0.1074,0.0082
+race_Caucasian,0.041,0.041,0.0076
+admission_source_group_Referral,0.0705,0.0705,0.0074
+admission_type_group_Elective,-0.026,0.026,0.007
+race_AfricanAmerican,0.0716,0.0716,0.007
+primary_diag_cat_Diabetes,0.0573,0.0573,0.0067
+admission_type_group_Urgent,0.0406,0.0406,0.0065
+diabetesMed_Yes,0.1045,0.1045,0.0063
+med_change_label_Yes,0.0,0.0,0.0062
+insulin_status_Steady,-0.0233,0.0233,0.0062
+primary_diag_cat_Other,-0.0392,0.0392,0.0061
+discharge_disposition_group_Short-Term Hospital,0.249,0.249,0.0061
+primary_diag_cat_Musculoskeletal,-0.1377,0.1377,0.0059
+med_change_label_No,-0.0139,0.0139,0.0059
+diabetesMed_No,-0.1184,0.1184,0.0058
+age_cohort_30-49,-0.0058,0.0058,0.0056
+admission_type_group_Other/Unknown,-0.0569,0.0569,0.0048
+insulin_status_Up,-0.0088,0.0088,0.0046
+primary_diag_cat_External/Supplemental,0.2439,0.2439,0.0046
+hba1c_status_>8,-0.0551,0.0551,0.0046
+discharge_disposition_group_Other/Unknown,0.0029,0.0029,0.0042
+admission_source_group_Transfer,-0.0774,0.0774,0.0041
+admission_source_group_Other/Unknown,-0.04,0.04,0.0037
+primary_diag_cat_Digestive,-0.0619,0.0619,0.0034
+primary_diag_cat_Genitourinary,-0.0382,0.0382,0.0032
+primary_diag_cat_Injury,-0.0216,0.0216,0.0031
+glu_serum_status_None,-0.1176,0.1176,0.003
+race_Missing,-0.1476,0.1476,0.0027
+hba1c_status_Norm,-0.0001,0.0001,0.0023
+hba1c_status_>7,-0.066,0.066,0.0022
+age_cohort_<30,-0.0772,0.0772,0.002
+primary_diag_cat_Neoplasms,0.0703,0.0703,0.0015
+glu_serum_status_Norm,-0.0221,0.0221,0.0015
+race_Hispanic,-0.0014,0.0014,0.001
+glu_serum_status_>300,0.0898,0.0898,0.0007
+glu_serum_status_>200,0.0361,0.0361,0.0006
+discharge_disposition_group_Left AMA,0.0069,0.0069,0.0003
+race_Other,-0.0066,0.0066,0.0003
+race_Asian,0.0291,0.0291,0.0001
+gender_Unknown,-0.0031,0.0031,0.0
+admission_type_group_Newborn,0.0023,0.0023,0.0
+admission_type_group_Trauma Center,-0.0211,0.0211,0.0
+primary_diag_cat_Missing,0.0196,0.0196,0.0

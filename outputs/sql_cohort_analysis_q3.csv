@@ -1,0 +1,3 @@
+gender,encounter_count,unique_patients,readmissions_30d,readmission_rate_30d_pct
+Female,53455,37239,6128,11.46
+Male,45885,32748,5186,11.3
